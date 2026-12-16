@@ -10,7 +10,7 @@ Requires an X11 session.
 sudo apt update
 sudo apt install git dialog xinput x11-xserver-utils xserver-xorg-input-wacom
 
-git clone <repository-url> ~/.local/share/wacom-setup
+git clone ssh://git@github.com/tfehler/wacom-setup.git ~/.local/share/wacom-setup
 mkdir -p ~/.local/bin
 ln -sf ~/.local/share/wacom-setup/wacom-setup.sh ~/.local/bin/wacom-setup
 ```
